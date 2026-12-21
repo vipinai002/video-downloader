@@ -1,0 +1,31 @@
+Video Downloader is free software under the GNU GPL v3 (see LICENSE.txt next to this file, or LICENSE in the source).
+Source code: https://github.com/vipinai002/video-downloader
+
+It uses these open-source projects:
+
+Separate programs in the installer
+  FFmpeg 8.1.2      GPL v3                https://ffmpeg.org
+                    build:                https://www.gyan.dev/ffmpeg/builds/
+                    source of this build: https://github.com/FFmpeg/FFmpeg/commit/38b88335f9
+  Node.js           MIT and others        https://github.com/nodejs/node/blob/main/LICENSE
+
+Inside the app
+  Python            PSF License           https://www.python.org
+  Qt / PySide6      LGPL v3               https://www.qt.io   source: https://code.qt.io/cgit/pyside/pyside-setup.git
+  yt-dlp            Unlicense             https://github.com/yt-dlp/yt-dlp
+  yt-dlp-ejs        Unlicense, MIT, ISC   https://github.com/yt-dlp/ejs
+  mutagen           GPL v2 or later       https://github.com/quodlibet/mutagen
+  pycryptodomex     BSD, public domain    https://github.com/Legrandin/pycryptodome
+  curl_cffi         MIT                   https://github.com/lexiforest/curl_cffi
+  cffi              MIT-0                 https://github.com/python-cffi/cffi
+  requests          Apache 2.0            https://github.com/psf/requests
+  urllib3           MIT                   https://github.com/urllib3/urllib3
+  charset-normalizer MIT                  https://github.com/jawah/charset_normalizer
+  idna              BSD                   https://github.com/kjd/idna
+  certifi           MPL 2.0               https://github.com/certifi/python-certifi
+  websockets        BSD                   https://github.com/python-websockets/websockets
+  Brotli            MIT                   https://github.com/google/brotli
+  PyInstaller       GPL v2 or later, with an exception for the apps it builds   https://pyinstaller.org
+
+Inside the browser extension
+  Mediabunny        MPL 2.0               https://mediabunny.dev   (licence text in extension/lib)

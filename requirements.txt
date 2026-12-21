@@ -1,0 +1,4 @@
+yt-dlp[default,curl-cffi]>=2026.10.26
+# Only the part the app uses. Pinned: upgrading the PySide6 packages in place can break them.
+PySide6_Essentials==6.12.0
+shiboken6==6.12.0

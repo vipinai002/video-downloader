@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Video Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/32.png" alt="" width="20" height="20">
+    <h1>Video Downloader</h1>
+    <span id="status" class="pill">Checking…</span>
+    <button id="settings" class="icon" title="Settings" aria-label="Settings">⚙</button>
+  </header>
+
+  <p id="updated" class="notice" hidden>A newer version is ready. To finish, open the browser's extensions page and press ⟳
+    on the Video Downloader card.</p>
+
+  <section id="jobsBox" hidden>
+    <h2>Downloads</h2>
+    <div id="jobs"></div>
+  </section>
+
+  <section id="caughtBox">
+    <h2>Videos caught on this page <span id="count"></span></h2>
+    <div id="list"></div>
+    <div id="empty" class="empty">
+      <p><b>Nothing caught yet.</b> Press play on the video — this list fills in while it plays.</p>
+      <p>Opened this page before installing the extension? Reload it, then press play.</p>
+      <button id="reload">Reload page</button>
+    </div>
+  </section>
+
+  <section id="pageBox">
+    <h2 id="pageHead">YouTube, Vimeo, X, Instagram and similar</h2>
+    <div class="item">
+      <div class="info">
+        <div id="pageTitle" class="title"></div>
+        <div id="pageHost" class="meta"></div>
+      </div>
+      <button id="sendPage">Send to app</button>
+    </div>
+    <div id="players"></div>
+    <p id="pageHint" class="hint"></p>
+  </section>
+
+  <p id="error" class="error" role="alert" hidden></p>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

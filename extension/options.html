@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Video Downloader settings</title>
+  <link rel="icon" href="icons/32.png">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body class="page">
+  <header>
+    <img src="icons/48.png" alt="" width="28" height="28">
+    <h1>Settings</h1>
+    <p id="saved" role="status"></p>
+  </header>
+
+  <div class="card">
+    <h2>Where to save videos</h2>
+    <label class="choice"><input type="radio" name="saveMode" value="downloads">
+      <span><b>A folder inside Downloads</b><small>Always works, never asks.</small></span></label>
+    <div class="under">
+      <span>Downloads \</span><input type="text" id="subfolder" aria-label="Folder name inside Downloads" maxlength="120">
+      <p class="hint">It's created if it doesn't exist. Leave it empty to save straight into Downloads.</p>
+    </div>
+    <label class="choice"><input type="radio" name="saveMode" value="folder">
+      <span><b>Any folder on this PC</b><small>Pick it once. After a restart the browser may ask you to allow it
+        again; choose “Allow on every visit”.</small></span></label>
+    <div class="under">
+      <button id="pick">Choose folder…</button><span id="folderName"></span>
+      <p id="folderHint" class="hint"></p>
+    </div>
+    <label class="choice"><input type="radio" name="saveMode" value="ask">
+      <span><b>Ask me every time</b><small>Opens the normal Save window for each video.</small></span></label>
+  </div>
+
+  <div class="card">
+    <h2>Quality</h2>
+    <p>For streams that offer more than one.</p>
+    <select id="quality" aria-label="Quality">
+      <option value="0">Best available</option>
+      <option value="1080">Up to 1080p</option>
+      <option value="720">Up to 720p</option>
+      <option value="480">Up to 480p</option>
+    </select>
+  </div>
+
+  <div class="card">
+    <h2>Main Download button</h2>
+    <label class="choice"><input type="radio" name="engine" value="extension">
+      <span><b>Download in the browser</b><small>Works without the app.</small></span></label>
+    <label class="choice"><input type="radio" name="engine" value="app">
+      <span><b>Send to the Video Downloader app</b><small>The app must be open. It uses the app's own folder and quality.</small></span></label>
+    <p style="margin:8px 0 0">YouTube, Vimeo, X, Instagram and similar sites always go through the app.</p>
+  </div>
+  <script type="module" src="options.js"></script>
+</body>
+</html>
